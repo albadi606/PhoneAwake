@@ -2,3 +2,10 @@
 session.json
 state.json
 last-result.txt
+
+# Never commit phone logs, dumps or app packages pulled while debugging
+*.log
+logcat*.txt
+dumpsys*.txt
+bugreport*
+*.apk
